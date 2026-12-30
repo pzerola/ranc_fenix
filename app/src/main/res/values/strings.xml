@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ranč Fénix</string>
+    <string name="choose_photo">Vybrať fotografiu</string>
+    <string name="open_link_error">Odkaz sa nepodarilo otvoriť.</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Zrušiť</string>
+</resources>

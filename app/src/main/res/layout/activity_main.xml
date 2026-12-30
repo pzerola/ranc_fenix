@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/wood_800"
+    android:orientation="vertical">
+
+    <!-- Horná lišta pre status bar (farba wood-800 ako hlavička webovej aplikácie) -->
+    <View
+        android:id="@+id/status_bar_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/wood_800" />
+
+    <!-- WebView zobrazujúci presný index.html cez bezpečný HTTPS kontext -->
+    <WebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/parchment_100"
+        android:overScrollMode="never" />
+
+    <!-- Spodná lišta pre navigačnú lištu a klávesnicu (farba parchment-100) -->
+    <View
+        android:id="@+id/nav_bar_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/parchment_100" />
+
+</LinearLayout>
